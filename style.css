@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #222;
+}
+
+.main {
+  height: 100%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+section {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+}
+
+.text-elem {
+  padding: 5px 8px;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  border: 1.5px solid black;
+  border-radius: 5px;
+  background-color: #111;
+}
+
+.text-elem-head {
+  font-weight: 600;
+  font-size: medium;
+  color: white;
+}
+
+.text-elem-para {
+  color: white;
+}
+
+.board {
+    border: 1px solid black;
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(50px, 1fr));
+}
+
+.block {
+  border: 1px solid #111;
+}
+
+.fill {
+  background: #fff;
+}
+
+.food {
+  background-color: red;
+}
+
+.modal {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  background-color: #1a1a1a78;
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal .start-head {
+  color: white;
+
+}
+
+.btn {
+  width: 100%;
+  padding: 10px 15px;
+  font-weight: 600;
+  font-size: large;
+  border-radius: 20px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  margin-top: 20px;
+}
+
+.btn:active {
+  scale: 0.95;
+}
+
+.game-over {
+  display: none;
+}
+
+.over-head {
+  color: white;
+}
